@@ -6,17 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DC7507542E29DA0D0082A60C /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC75074D2E29DA0D0082A60C /* Preview Assets.xcassets */; };
+		DC7507552E29DA0D0082A60C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DC75074F2E29DA0D0082A60C /* Assets.xcassets */; };
+		DC7507562E29DA0D0082A60C /* BookModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC7507502E29DA0D0082A60C /* BookModel.swift */; };
+		DC7507572E29DA0D0082A60C /* BookWormApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC7507512E29DA0D0082A60C /* BookWormApp.swift */; };
+		DC7507582E29DA0D0082A60C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC7507522E29DA0D0082A60C /* ContentView.swift */; };
+		DC75075A2E29DA900082A60C /* AddBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC7507592E29DA900082A60C /* AddBookView.swift */; };
+		DC75075C2E2C8A5A0082A60C /* RatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC75075B2E2C8A5A0082A60C /* RatingView.swift */; };
+		DC75075E2E2D1E6C0082A60C /* EmojiRatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC75075D2E2D1E6C0082A60C /* EmojiRatingView.swift */; };
+		DC7507602E2D23190082A60C /* DetailViewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC75075F2E2D23190082A60C /* DetailViewView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		DC7507382E29D8E00082A60C /* BookWorm.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BookWorm.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC75074D2E29DA0D0082A60C /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		DC75074F2E29DA0D0082A60C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		DC7507502E29DA0D0082A60C /* BookModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookModel.swift; sourceTree = "<group>"; };
+		DC7507512E29DA0D0082A60C /* BookWormApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookWormApp.swift; sourceTree = "<group>"; };
+		DC7507522E29DA0D0082A60C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		DC7507592E29DA900082A60C /* AddBookView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBookView.swift; sourceTree = "<group>"; };
+		DC75075B2E2C8A5A0082A60C /* RatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingView.swift; sourceTree = "<group>"; };
+		DC75075D2E2D1E6C0082A60C /* EmojiRatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiRatingView.swift; sourceTree = "<group>"; };
+		DC75075F2E2D23190082A60C /* DetailViewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		DC75073A2E29D8E00082A60C /* BookWorm */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = BookWorm;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		DC7507352E29D8E00082A60C /* Frameworks */ = {
@@ -32,7 +45,7 @@
 		DC75072F2E29D8E00082A60C = {
 			isa = PBXGroup;
 			children = (
-				DC75073A2E29D8E00082A60C /* BookWorm */,
+				DC7507532E29DA0D0082A60C /* BookWorm */,
 				DC7507392E29D8E00082A60C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +56,30 @@
 				DC7507382E29D8E00082A60C /* BookWorm.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DC75074E2E29DA0D0082A60C /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				DC75074D2E29DA0D0082A60C /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		DC7507532E29DA0D0082A60C /* BookWorm */ = {
+			isa = PBXGroup;
+			children = (
+				DC75074E2E29DA0D0082A60C /* Preview Content */,
+				DC75074F2E29DA0D0082A60C /* Assets.xcassets */,
+				DC7507502E29DA0D0082A60C /* BookModel.swift */,
+				DC7507512E29DA0D0082A60C /* BookWormApp.swift */,
+				DC7507522E29DA0D0082A60C /* ContentView.swift */,
+				DC75075F2E2D23190082A60C /* DetailViewView.swift */,
+				DC75075D2E2D1E6C0082A60C /* EmojiRatingView.swift */,
+				DC75075B2E2C8A5A0082A60C /* RatingView.swift */,
+				DC7507592E29DA900082A60C /* AddBookView.swift */,
+			);
+			path = BookWorm;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +96,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				DC75073A2E29D8E00082A60C /* BookWorm */,
 			);
 			name = BookWorm;
 			packageProductDependencies = (
@@ -109,6 +143,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DC7507542E29DA0D0082A60C /* Preview Assets.xcassets in Resources */,
+				DC7507552E29DA0D0082A60C /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +155,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DC7507602E2D23190082A60C /* DetailViewView.swift in Sources */,
+				DC7507562E29DA0D0082A60C /* BookModel.swift in Sources */,
+				DC7507572E29DA0D0082A60C /* BookWormApp.swift in Sources */,
+				DC7507582E29DA0D0082A60C /* ContentView.swift in Sources */,
+				DC75075C2E2C8A5A0082A60C /* RatingView.swift in Sources */,
+				DC75075E2E2D1E6C0082A60C /* EmojiRatingView.swift in Sources */,
+				DC75075A2E29DA900082A60C /* AddBookView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
